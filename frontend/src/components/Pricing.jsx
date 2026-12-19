@@ -17,15 +17,20 @@ const Pricing = () => {
     }
   };
 
-  const calculatePrice = (basePrice) => {
-    if (billingCycle === 'annual') {
-      return (basePrice * 0.9).toFixed(0);
-    }
-    return basePrice;
+  // Tarifs 2027 ($ CAD / utilisateur / mois)
+  const prices = {
+    monthly: [16, 23, 29],
+    annual: [14, 20, 27]
   };
-
-  const basePrices = [12, 20, 27];
   const counts = [30, 40, 50];
+
+  const getPrice = (index) => prices[billingCycle][index];
+
+  // Total affiché : par mois en mensuel, par an en annuel
+  const getTotal = (index) => {
+    const months = billingCycle === 'annual' ? 12 : 1;
+    return getPrice(index) * counts[index] * months;
+  };
 
   return (
     <section id="pricing" className="py-24 bg-white" aria-labelledby="pricing-title">
@@ -62,9 +67,6 @@ const Pricing = () => {
               }`}
             >
               {pricingData.annual}
-              <span className="absolute -top-2 -right-2 bg-[#D9072B] text-white text-xs px-2 py-0.5 rounded-full">
-                {pricingData.discount}
-              </span>
             </button>
           </div>
         </div>
@@ -93,12 +95,12 @@ const Pricing = () => {
                 <div className="mb-6">
                   <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
                     <span className="text-4xl md:text-5xl font-bold text-[#D9072B] whitespace-nowrap">
-                      {calculatePrice(basePrices[index])}$
+                      {getPrice(index)}$
                     </span>
                     <span className="text-sm md:text-base text-gray-600 whitespace-nowrap">{pricingData.perFirefighter}</span>
                   </div>
                   <p className="text-sm text-gray-500 mt-2">
-                    {(calculatePrice(basePrices[index]) * counts[index]).toFixed(0)}$/{billingCycle === 'monthly' ? (language === 'fr' ? 'mois' : 'month') : pricingData.billedAnnually} ({counts[index]} {language === 'fr' ? 'pompiers' : 'firefighters'})
+                    {getTotal(index).toLocaleString(language === 'fr' ? 'fr-CA' : 'en-CA')}$/{billingCycle === 'monthly' ? (language === 'fr' ? 'mois' : 'month') : pricingData.billedAnnually} ({counts[index]} {language === 'fr' ? 'utilisateurs' : 'users'})
                   </p>
                   {billingCycle === 'annual' && (
                     <p className="text-sm text-green-600 mt-1 font-medium">

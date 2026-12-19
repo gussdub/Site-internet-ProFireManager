@@ -28,7 +28,7 @@ const FAQModal = ({ isOpen, onClose }) => {
       questions: [
         {
           q: 'Comment fonctionne la tarification ?',
-          a: 'La tarification est simple et transparente : vous payez par personne active, par mois. Les tarifs dégressifs commencent à 12$/personne/mois (0-30 personnes), puis 20$/personne/mois (31-50), et 27$/personne/mois (51+). Un rabais de 10% est appliqué pour la facturation annuelle.'
+          a: 'La tarification est simple et transparente : vous payez par utilisateur actif, par mois. En facturation mensuelle : 16$/utilisateur/mois (0-30 utilisateurs), 23$/utilisateur/mois (31-50) et 29$/utilisateur/mois (51+). En facturation annuelle, les tarifs descendent à 14$, 20$ et 27$/utilisateur/mois.'
         },
         {
           q: 'Y a-t-il des frais cachés ?',
@@ -66,7 +66,7 @@ const FAQModal = ({ isOpen, onClose }) => {
         },
         {
           q: 'Quel type de support est fourni ?',
-          a: 'Support par email inclus pour tous les abonnements avec temps de réponse sous 24h. Un support premium 24/7 est disponible en option (+5$/personne/mois).'
+          a: 'Support par email inclus pour tous les abonnements avec temps de réponse sous 24h. Un support premium 24/7 est disponible en option (+5$/utilisateur/mois).'
         },
         {
           q: 'Les données sont-elles isolées entre organisations ?',

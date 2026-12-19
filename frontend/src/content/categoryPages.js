@@ -38,7 +38,7 @@ export const CATEGORY_PAGES = {
         },
         {
           "q": "Combien coûte ProFireManager ?",
-          "a": "La tarification débute à 12 $ CAD par personne par mois (0 à 30 personnes), 20 $ de 31 à 50, et 27 $ à partir de 51, avec un rabais de 10 % en facturation annuelle."
+          "a": "La tarification débute à 14 $ CAD par utilisateur par mois en facturation annuelle : 16 $ (0 à 30 utilisateurs), 23 $ (31 à 50) et 29 $ (51 et plus) en facturation mensuelle, ou 14 $, 20 $ et 27 $ en facturation annuelle."
         },
         {
           "q": "Y a-t-il une application mobile pour les pompiers ?",
@@ -84,7 +84,7 @@ export const CATEGORY_PAGES = {
         },
         {
           "q": "How much does ProFireManager cost?",
-          "a": "Pricing starts at CAD $12 per person per month (0 to 30 people), $20 for 31 to 50, and $27 from 51 and up, with a 10% discount on annual billing."
+          "a": "Pricing starts at CAD $14 per user per month on annual billing: $16 (0 to 30 users), $23 (31 to 50) and $29 (51 and up) on monthly billing, or $14, $20 and $27 on annual billing."
         },
         {
           "q": "Is there a mobile app for firefighters?",
@@ -193,7 +193,7 @@ export const CATEGORY_PAGES = {
   "paie-pompiers": {
     "fr": {
       "metaTitle": "Logiciel de paie pour pompiers | ProFireManager",
-      "metaDescription": "Calcul automatique de la paie selon les gardes, heures et interventions. Fin des feuilles de temps manuelles. Tarification dès 12 $/personne/mois. Demandez une démo.",
+      "metaDescription": "Calcul automatique de la paie selon les gardes, heures et interventions. Fin des feuilles de temps manuelles. Tarification dès 14 $/utilisateur/mois. Demandez une démo.",
       "badge": "Module paie intégré",
       "h1": "Logiciel de paie pour pompiers",
       "intro": "ProFireManager est un logiciel de paie pour pompiers qui calcule automatiquement la rémunération à partir des gardes, des heures travaillées et des interventions. Multi-taux horaires, primes de repas et périodes de paie personnalisables, avec export vers votre logiciel de paie externe. Fini les feuilles de temps remplies à la main.",
@@ -211,8 +211,8 @@ export const CATEGORY_PAGES = {
           "desc": "Générez des exports prêts pour vos logiciels de paie externes, avec codes de paie configurables par service. Vous gardez votre solution comptable actuelle et éliminez la double saisie."
         },
         {
-          "title": "Tarification transparente dès 12 $/personne/mois",
-          "desc": "Prix public et sans surprise : 12 $ (0 à 30 personnes), 20 $ (31 à 50), 27 $ (51 et plus), avec un rabais de 10 % en facturation annuelle. Vous payez selon la taille réelle de votre service."
+          "title": "Tarification transparente dès 14 $/utilisateur/mois",
+          "desc": "Prix public et sans surprise : 16 $ (0 à 30 utilisateurs), 23 $ (31 à 50) et 29 $ (51 et plus) en facturation mensuelle, ou 14 $, 20 $ et 27 $ en facturation annuelle. Vous payez selon la taille réelle de votre service."
         }
       ],
       "faq": [
@@ -230,7 +230,7 @@ export const CATEGORY_PAGES = {
         },
         {
           "q": "Combien coûte le logiciel de paie pour pompiers ?",
-          "a": "La tarification est publique et débute à 12 $ CAD par personne par mois pour 0 à 30 personnes, 20 $ de 31 à 50, et 27 $ à partir de 51 personnes. Un rabais de 10 % s'applique en facturation annuelle. La paie fait partie des 12 modules intégrés de la plateforme."
+          "a": "La tarification est publique et débute à 14 $ CAD par utilisateur par mois en facturation annuelle : 16 $ (0 à 30 utilisateurs), 23 $ (31 à 50) et 29 $ (51 et plus) en facturation mensuelle, ou 14 $, 20 $ et 27 $ en facturation annuelle. La paie fait partie des 12 modules intégrés de la plateforme."
         }
       ],
       "ctaTitle": "Voyez le module paie en action",
@@ -239,7 +239,7 @@ export const CATEGORY_PAGES = {
     },
     "en": {
       "metaTitle": "Firefighter Payroll Software | ProFireManager",
-      "metaDescription": "Automatically calculate payroll from shifts, hours and calls. End manual timesheets. Transparent pricing from $12 CAD per person per month. Request a demo.",
+      "metaDescription": "Automatically calculate payroll from shifts, hours and calls. End manual timesheets. Transparent pricing from $14 CAD per user per month. Request a demo.",
       "badge": "Integrated payroll module",
       "h1": "Firefighter payroll software",
       "intro": "ProFireManager is firefighter payroll software that automatically calculates pay from on-call shifts, hours worked and emergency calls. It supports multiple hourly rates, meal premiums and customizable pay periods, with exports to your external payroll software. No more timesheets filled out by hand.",
@@ -257,8 +257,8 @@ export const CATEGORY_PAGES = {
           "desc": "Generate exports ready for external payroll software, with pay codes you can configure per department. Keep your current accounting solution and eliminate double data entry."
         },
         {
-          "title": "Transparent pricing from $12/person/month",
-          "desc": "Public, no-surprise pricing: $12 (0 to 30 people), $20 (31 to 50), $27 (51 and up), with a 10% discount on annual billing. You pay based on the actual size of your department."
+          "title": "Transparent pricing from $14/user/month",
+          "desc": "Public, no-surprise pricing: $16 (0 to 30 users), $23 (31 to 50) and $29 (51 and up) on monthly billing, or $14, $20 and $27 on annual billing. You pay based on the actual size of your department."
         }
       ],
       "faq": [
@@ -276,7 +276,7 @@ export const CATEGORY_PAGES = {
         },
         {
           "q": "How much does firefighter payroll software cost?",
-          "a": "Pricing is public and starts at $12 CAD per person per month for 0 to 30 people, $20 from 31 to 50, and $27 from 51 people. A 10% discount applies to annual billing. Payroll is one of the 12 integrated modules on the platform."
+          "a": "Pricing is public and starts at $14 CAD per user per month on annual billing: $16 (0 to 30 users), $23 (31 to 50) and $29 (51 and up) on monthly billing, or $14, $20 and $27 on annual billing. Payroll is one of the 12 integrated modules on the platform."
         }
       ],
       "ctaTitle": "See the payroll module in action",

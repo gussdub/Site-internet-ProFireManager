@@ -52,8 +52,9 @@ Formations & certifications · Prévention · Disponibilités · Rapports PDF/Ex
 Apps iOS/Android · Notifications push · Bilingue FR/EN · Multi-caserne (MRC)
 
 ## Tarification (à afficher — avantage vs ICO qui ne publie aucun prix)
-> À partir de 12 $ CAD / personne / mois. 3 niveaux : 12 $ (0-30 personnes),
-> 20 $ (31-50), 27 $ (51+). Rabais de 10 % en facturation annuelle.
+> À partir de 14 $ CAD / utilisateur / mois (facturation annuelle). 3 niveaux :
+> mensuel 16 $ (0-30 utilisateurs), 23 $ (31-50), 29 $ (51+) ;
+> annuel 14 $, 20 $, 27 $. Module Prévention : +5 $ / utilisateur / mois.
 
 ## Public cible
 Services de sécurité incendie municipaux et régionaux, MRC et regroupements —

@@ -24,7 +24,7 @@ const FAQPage = () => {
       {
         category: 'Tarification',
         questions: [
-          { q: 'Comment fonctionne la tarification ?', a: 'Tarification simple par personne active : 12$/mois (0-30), 20$/mois (31-50), 27$/mois (51+). Rabais de 10% en annuel.' },
+          { q: 'Comment fonctionne la tarification ?', a: 'Tarification simple par utilisateur actif : 16$/mois (0-30), 23$/mois (31-50), 29$/mois (51+) en mensuel, ou 14$, 20$ et 27$/mois en facturation annuelle.' },
           { q: 'Y a-t-il des frais cachés ?', a: 'Non, aucun frais caché. Le module Prévention est optionnel.' }
         ]
       }
@@ -45,7 +45,7 @@ const FAQPage = () => {
       {
         category: 'Pricing',
         questions: [
-          { q: 'How does pricing work?', a: 'Simple per-firefighter pricing: $12/mo (0-30), $20/mo (31-50), $27/mo (51+). 10% discount for annual billing.' },
+          { q: 'How does pricing work?', a: 'Simple per-firefighter pricing: $16/mo (0-30), $23/mo (31-50), $29/mo (51+) on monthly billing, or $14, $20 and $27/mo on annual billing.' },
           { q: 'Are there hidden fees?', a: 'No hidden fees. Prevention module is optional.' }
         ]
       }

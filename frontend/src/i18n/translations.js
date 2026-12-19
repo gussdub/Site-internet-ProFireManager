@@ -106,26 +106,25 @@ export const translations = {
       roiStats: [
         { value: '8h', label: 'Temps admin économisé/semaine' },
         { value: '14 560$', label: 'Économie annuelle estimée' },
-        { value: '3 660$', label: 'Coût annuel (15 pompiers)' }
+        { value: '4 020$', label: 'Coût annuel (15 pompiers)' }
       ]
     },
 
     // Pricing
     pricing: {
       title: 'Tarification Simple et Transparente',
-      subtitle: 'Payez uniquement pour le nombre de personnes actives.',
+      subtitle: 'Payez uniquement pour le nombre d\'utilisateurs actifs.',
       monthly: 'Mensuel',
       annual: 'Annuel',
-      discount: '-10%',
-      perFirefighter: '/personne/mois',
+      perFirefighter: '/utilisateur/mois',
       popular: 'Le plus populaire',
       tiers: [
-        { name: '0 à 30 personnes', count: 30, setupFee: 1500 },
-        { name: '31 à 50 personnes', count: 40, setupFee: 2500 },
-        { name: '51+ personnes', count: 50, setupFee: 3500 }
+        { name: '0 à 30 utilisateurs', count: 30, setupFee: 1500 },
+        { name: '31 à 50 utilisateurs', count: 40, setupFee: 2500 },
+        { name: '51+ utilisateurs', count: 50, setupFee: 3500 }
       ],
-      billedAnnually: 'facturé annuellement',
-      annualSavings: 'Facturé annuellement - Économie de 10%',
+      billedAnnually: 'an',
+      annualSavings: 'Facturé annuellement',
       startNow: 'Demander une démo',
       setupFeeLabel: 'Paramétrage initial',
       setupFeeSuffix: '(unique)',
@@ -149,7 +148,7 @@ export const translations = {
         'Support par email et mises à jour automatiques'
       ],
       optionalTitle: 'Module Optionnel',
-      optionalModule: 'Module Prévention : +3$/personne/mois',
+      optionalModule: 'Module Prévention : +5$/utilisateur/mois',
       setupFeeNote: 'Les frais de paramétrage couvrent : la configuration initiale de votre organisation, l\'import de vos employés et équipements, le paramétrage des équipes de garde, la configuration de la paie et des notifications, ainsi que la formation initiale de vos administrateurs. Frais uniques, payables au lancement. Prix en dollars canadiens, taxes en sus.'
     },
 
@@ -607,26 +606,25 @@ export const translations = {
       roiStats: [
         { value: '8h', label: 'Admin time saved/week' },
         { value: '$14,560', label: 'Estimated annual savings' },
-        { value: '$3,660', label: 'Annual cost (15 firefighters)' }
+        { value: '$4,020', label: 'Annual cost (15 firefighters)' }
       ]
     },
 
     // Pricing
     pricing: {
       title: 'Simple and Transparent Pricing',
-      subtitle: 'Pay only for the number of active people.',
+      subtitle: 'Pay only for the number of active users.',
       monthly: 'Monthly',
       annual: 'Annual',
-      discount: '-10%',
-      perFirefighter: '/person/month',
+      perFirefighter: '/user/month',
       popular: 'Most Popular',
       tiers: [
-        { name: '0 to 30 people', count: 30, setupFee: 1500 },
-        { name: '31 to 50 people', count: 40, setupFee: 2500 },
-        { name: '51+ people', count: 50, setupFee: 3500 }
+        { name: '0 to 30 users', count: 30, setupFee: 1500 },
+        { name: '31 to 50 users', count: 40, setupFee: 2500 },
+        { name: '51+ users', count: 50, setupFee: 3500 }
       ],
-      billedAnnually: 'billed annually',
-      annualSavings: 'Billed annually - 10% savings',
+      billedAnnually: 'year',
+      annualSavings: 'Billed annually',
       startNow: 'Request a Demo',
       setupFeeLabel: 'Initial setup',
       setupFeeSuffix: '(one-time)',
@@ -650,7 +648,7 @@ export const translations = {
         'Email support and automatic updates'
       ],
       optionalTitle: 'Optional Module',
-      optionalModule: 'Prevention Module: +$3/person/month',
+      optionalModule: 'Prevention Module: +$5/user/month',
       setupFeeNote: 'Setup fees cover: initial configuration of your organization, import of your employees and equipment, configuration of guard teams, payroll and notification setup, and initial training of your administrators. One-time fee, payable at launch. Prices in Canadian dollars, taxes extra.'
     },
 
